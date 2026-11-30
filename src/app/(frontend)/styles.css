@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-sky-bg: #B3D4EE;
+  --color-steel-blue: #4D7EC9;
+  --color-ink: #3D3939;
+  --color-paper: #FFFFFF;
+
+  --font-sans: 'Nunito', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+}
+
+html, body {
+  font-family: 'Nunito', system-ui, sans-serif;
+  background: #B3D4EE;
+  color: #3D3939;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100%;
+}
+
+#root {
+  min-height: 100vh;
+  background: #B3D4EE;
+}
+
+/* pill inputs */
+.input-pill {
+  display: block;
+  width: 100%;
+  background: #fff;
+  border: none;
+  border-radius: 9999px;
+  padding: 0.75rem 1.25rem;
+  font-family: 'Nunito', sans-serif;
+  font-size: 1rem;
+  color: #3D3939;
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.18);
+  outline: none;
+  transition: box-shadow 0.15s;
+}
+.input-pill:focus {
+  box-shadow: 4px 4px 16px rgba(0,0,0,0.26);
+}
+.input-pill.input-error {
+  box-shadow: 0 0 0 2px #b42318, 4px 4px 10px rgba(0,0,0,0.18);
+}
+.input-pill::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+.field-error {
+  margin: 0.5rem 0.75rem 0;
+  color: #8f1d18;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.form-error {
+  padding: 0.75rem 1rem;
+  border: 1px solid #d97b73;
+  border-radius: 0.75rem;
+  background: #fff3f2;
+  color: #8f1d18;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.textarea-rounded {
+  display: block;
+  width: 100%;
+  background: #fff;
+  border: none;
+  border-radius: 1.5rem;
+  padding: 1rem 1.25rem;
+  font-family: 'Nunito', sans-serif;
+  font-size: 1rem;
+  color: #3D3939;
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.18);
+  outline: none;
+  resize: vertical;
+  min-height: 8rem;
+}
+.textarea-rounded.input-error {
+  box-shadow: 0 0 0 2px #b42318, 4px 4px 10px rgba(0,0,0,0.18);
+}
+
+/* buttons */
+.btn-outline {
+  background: #fff;
+  border: 1.5px solid #3D3939;
+  border-radius: 6px;
+  padding: 0.6rem 2.5rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #3D3939;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.btn-outline:hover { background: #f0f0f0; }
+
+.btn-blue {
+  background: #4D7EC9;
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 2.5rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.06em;
+  color: #fff;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background 0.15s;
+}
+.btn-blue:hover { background: #3a68b0; }
+
+/* white card */
+.card-white {
+  background: #fff;
+  border-radius: 1.25rem;
+  box-shadow: 6px 6px 20px rgba(0,0,0,0.15);
+}
+
+/* hide scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.2); border-radius: 4px; }
+
+.page-title {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
+  font-size: clamp(2.2rem, 6vw, 3.5rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #3D3939;
+  text-align: center;
+}
+
+.hero-serif {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(2rem, 5.5vw, 4rem);
+  line-height: 1.15;
+  color: #1a1a1a;
+}
+
+.quote-serif {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(0.95rem, 2vw, 1.15rem);
+  line-height: 1.75;
+  color: #3D3939;
+}
+
+.figma-custom-code-fragment {
+  display: contents;
+}
+
+.figma-bypass-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2147483647;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  font: 600 14px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.figma-bypass-link:focus {
+  transform: translateY(0);
+}
