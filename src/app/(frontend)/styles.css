@@ -24,6 +24,25 @@ html, body {
   background: #B3D4EE;
 }
 
+/* Make interactive controls visually identifiable on pointer devices. */
+:is(
+  a[href],
+  button:not(:disabled),
+  summary,
+  [role='button'],
+  label[for],
+  select:not(:disabled),
+  input[type='button']:not(:disabled),
+  input[type='submit']:not(:disabled),
+  input[type='reset']:not(:disabled)
+) {
+  cursor: pointer;
+}
+
+:is(button, select, input):disabled {
+  cursor: not-allowed;
+}
+
 /* pill inputs */
 .input-pill {
   display: block;
